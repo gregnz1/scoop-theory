@@ -2,439 +2,278 @@
   "source": {
     "label": "Gelato Messina current specials",
     "url": "https://specials.gelatomessina.com/current-specials",
-    "checkedAt": "2026-11-05"
+    "checkedAt": "2026-12-03"
   },
   "rotation": {
-    "label": "November 2026 specials",
-    "from": "2026-11-03",
-    "to": "2026-12-01"
+    "label": "December 2026 specials",
+    "from": "2026-12-01",
+    "to": "2027-01-05"
   },
   "flavours": [
     {
-      "id": "bishciaffed",
-      "sourceSlug": "bishciaffed",
-      "name": "Bishciaffed",
-      "kind": "special",
-      "format": "gelato",
-      "family": "bakery",
-      "description": "Baked cheesecake gelato with spiced biscuit fudge and spiced biscuit crumb.",
-      "sensory": "Tangy cheesecake with caramelised spiced-biscuit fudge and crumb - rich and warm, so it wants berry or citrus beside it.",
-      "colour": "#c68e6c",
-      "profile": {
-        "richness": 5,
-        "brightness": 1,
-        "sweetness": 4,
-        "roast": 2
-      },
-      "tags": [
-        "cheesecake",
-        "biscuit",
-        "fudge",
-        "caramel",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "strawberry",
-          "why": "Berry over cheesecake - the classic topping, served as a sorbet."
-        },
-        {
-          "id": "blood-orange",
-          "why": "Bitter orange and warm spice, like a Christmas cheesecake."
-        },
-        {
-          "id": "coffee",
-          "why": "Spiced biscuit and espresso - the cafe-counter pairing."
-        },
-        {
-          "id": "boysenberry",
-          "why": "Tangy berry yoghurt keeps the cheesecake theme but lighter."
-        }
-      ]
-    },
-    {
-      "id": "chai-lo",
-      "sourceSlug": "chai-lo",
-      "name": "Chai-Lo",
-      "kind": "special",
-      "format": "gelato",
-      "family": "chocolate",
-      "description": "Sticky chai gelato and Milo gelato with Milo and Milo topping.",
-      "sensory": "Warm chai spice against malty, crunchy Milo - sweet and cosy, so it likes a sharp fruit or bitter roast to wake it up.",
-      "colour": "#8b5a49",
-      "profile": {
-        "richness": 4,
-        "brightness": 0,
-        "sweetness": 4,
-        "roast": 3
-      },
-      "tags": [
-        "malt",
-        "chocolate",
-        "milk chocolate",
-        "cocoa",
-        "milk",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "coffee",
-          "why": "Espresso turns chai and malt into a spiced mocha."
-        },
-        {
-          "id": "blood-orange",
-          "why": "Bitter orange cuts the malt and sharpens the chai spice."
-        },
-        {
-          "id": "sassy-lassi",
-          "why": "Masala chai and mango lassi - an Indian cafe cup."
-        },
-        {
-          "id": "cowabunga",
-          "why": "Malt on malt - Milo meets malted milk cheesecake."
-        }
-      ]
-    },
-    {
-      "id": "cheese-louise",
-      "sourceSlug": "cheese-louise",
-      "name": "Cheese Louise",
+      "id": "apple-pie-v2-0",
+      "sourceSlug": "apple-pie-v2-0",
+      "name": "Apple Pie V2.0",
       "kind": "special",
       "format": "gelato",
       "family": "custard",
-      "description": "Maple syrup gelato with baked cheesecake chunks and maple caramel.",
-      "sensory": "Sticky maple caramel with soft cheesecake chunks - very sweet, so it needs a sharp sorbet or a bitter edge.",
+      "description": "Gelato with spiced vanilla gelato, salted caramel and apple cream cheese pie.",
+      "sensory": "A current gelato profiled around caramel, vanilla and cheesecake.",
       "colour": "#dda869",
       "profile": {
         "richness": 5,
-        "brightness": 1,
-        "sweetness": 5,
-        "roast": 1
-      },
-      "tags": [
-        "caramel",
-        "cheesecake",
-        "cake",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "lemon",
-          "why": "Sharp lemon turns maple cheesecake into something like a lemon tart."
-        },
-        {
-          "id": "strawberry",
-          "why": "Berry on cheesecake, with the maple as the drizzle."
-        },
-        {
-          "id": "coffee",
-          "why": "Espresso bitterness tames the maple - a pancake-breakfast pairing."
-        },
-        {
-          "id": "bishciaffed",
-          "why": "Two cheesecakes side by side - maple and spiced biscuit."
-        }
-      ]
-    },
-    {
-      "id": "coconut-pandan-tiramisu",
-      "sourceSlug": "coconut-pandan-tiramisu",
-      "name": "Coconut Pandan Tiramisu",
-      "kind": "special",
-      "format": "gelato",
-      "family": "tropical",
-      "description": "Coconut tiramisu gelato with pandan-soaked biscuits.",
-      "sensory": "Soft coconut and coffee with grassy, vanilla-like pandan biscuits - mellow and creamy, and good with a tropical sorbet lift.",
-      "colour": "#efb04f",
-      "profile": {
-        "richness": 4,
-        "brightness": 0,
-        "sweetness": 3,
-        "roast": 3
-      },
-      "tags": [
-        "coconut",
-        "pandan",
-        "coffee",
-        "biscuit",
-        "tropical",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "pandan-coconut",
-          "why": "Pandan and coconut again, lighter and cleaner as a sorbet."
-        },
-        {
-          "id": "passionfruit",
-          "why": "Tart passionfruit lifts the coconut and cuts the coffee cream."
-        },
-        {
-          "id": "tiramisu",
-          "why": "Classic and tropical tiramisu side by side."
-        },
-        {
-          "id": "mango",
-          "why": "Juicy mango leans into the coconut for a Southeast Asian cup."
-        }
-      ]
-    },
-    {
-      "id": "cowabunga",
-      "sourceSlug": "cowabunga",
-      "name": "Cowabunga",
-      "kind": "special",
-      "format": "gelato",
-      "family": "bakery",
-      "description": "Jersey milk gelato with Malt 'O' Milk crunch and malted milk cheesecake.",
-      "sensory": "Milky and malty with a biscuity crunch - gentle and sweet, so it takes well to chocolate depth or a sharp berry.",
-      "colour": "#c68e6c",
-      "profile": {
-        "richness": 4,
-        "brightness": 0,
-        "sweetness": 4,
-        "roast": 1
-      },
-      "tags": [
-        "milk",
-        "malt",
-        "biscuit",
-        "cheesecake",
-        "crunch",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "strawberry",
-          "why": "Strawberry milk with a malt biscuit - a milk-bar classic."
-        },
-        {
-          "id": "chocolate-fondant",
-          "why": "Dark chocolate gives the milk and malt a thickshake depth."
-        },
-        {
-          "id": "chai-lo",
-          "why": "Malted milk meets Milo for a full milk-bar cup."
-        },
-        {
-          "id": "passionfruit",
-          "why": "Tart passionfruit cuts through the cheesecake and milk."
-        }
-      ]
-    },
-    {
-      "id": "gorgeous-dave",
-      "sourceSlug": "gorgeous-dave",
-      "name": "Gorgeous Dave",
-      "kind": "special",
-      "format": "gelato",
-      "family": "custard",
-      "description": "Caramel gelato with caramel sauce and stroopwafels.",
-      "sensory": "Buttery caramel on caramel with chewy waffle-biscuit pieces - very sweet, so it wants bitterness or a sharp fruit.",
-      "colour": "#dda869",
-      "profile": {
-        "richness": 4,
-        "brightness": 0,
-        "sweetness": 5,
-        "roast": 2
-      },
-      "tags": [
-        "caramel",
-        "waffle",
-        "biscuit",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "coffee",
-          "why": "Stroopwafel over a coffee cup - the Dutch way."
-        },
-        {
-          "id": "blood-orange",
-          "why": "Bitter orange cuts through double caramel."
-        },
-        {
-          "id": "cone-ception",
-          "why": "Waffle and waffle - stroopwafel meets cone crunch."
-        },
-        {
-          "id": "chocolate-sorbet",
-          "why": "Dark cocoa adds bitterness without more cream."
-        }
-      ]
-    },
-    {
-      "id": "mississippi-mud-pie-fings-0593",
-      "sourceSlug": "mississippi-mud-pie-fings-0593",
-      "name": "Mississippi Mud Pie",
-      "kind": "special",
-      "format": "gelato",
-      "family": "chocolate",
-      "description": "Custard gelato with dulce de leche, chocolate mudcake, chocolate topping and chocolate crumb.",
-      "sensory": "Dense chocolate cake and milky caramel through custard - a whole dessert in a scoop, so give it something sharp or roasty.",
-      "colour": "#8b5a49",
-      "profile": {
-        "richness": 5,
-        "brightness": 0,
-        "sweetness": 4,
-        "roast": 3
-      },
-      "tags": [
-        "chocolate",
-        "cake",
-        "custard",
-        "dulce de leche",
-        "caramel",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "strawberry",
-          "why": "Fresh berry cuts the mudcake like a chocolate-dipped strawberry."
-        },
-        {
-          "id": "coffee",
-          "why": "Espresso turns cake, custard and caramel into a mocha."
-        },
-        {
-          "id": "blood-orange",
-          "why": "Bitter orange with chocolate cake - a jaffa reset."
-        },
-        {
-          "id": "vanilla",
-          "why": "Plain custard to stretch out the chocolate and caramel."
-        }
-      ]
-    },
-    {
-      "id": "mr-messina",
-      "sourceSlug": "mr-messina",
-      "name": "Mr Messina",
-      "kind": "special",
-      "format": "gelato",
-      "family": "bakery",
-      "description": "Fior di latte gelato with baked cheesecake, pretzel crust and pretzel fudge.",
-      "sensory": "Salty pretzel and fudge around tangy cheesecake - rich and sweet-salty, so it wants a bright berry or citrus lift.",
-      "colour": "#c68e6c",
-      "profile": {
-        "richness": 5,
-        "brightness": 1,
-        "sweetness": 4,
-        "roast": 2
-      },
-      "tags": [
-        "cheesecake",
-        "biscuit",
-        "fudge",
-        "salt",
-        "milk",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "strawberry",
-          "why": "Strawberry on cheesecake, with pretzel for a salty edge."
-        },
-        {
-          "id": "passionfruit",
-          "why": "Passionfruit, the classic cheesecake topping, cuts the fudge."
-        },
-        {
-          "id": "salted-caramel",
-          "why": "Salt meets salt - pretzel fudge and salted caramel."
-        },
-        {
-          "id": "coffee",
-          "why": "Espresso keeps the fudge and cheesecake from getting heavy."
-        }
-      ]
-    },
-    {
-      "id": "number-two",
-      "sourceSlug": "number-two",
-      "name": "Number Two",
-      "kind": "special",
-      "format": "gelato",
-      "family": "nut",
-      "description": "Peanut gelato with chocolate brownie and dulce de leche.",
-      "sensory": "Roasted peanut, fudgy brownie and milky caramel - a candy-bar scoop that needs sharp fruit or bitterness beside it.",
-      "colour": "#c8ad78",
-      "profile": {
-        "richness": 5,
-        "brightness": 0,
-        "sweetness": 5,
-        "roast": 3
-      },
-      "tags": [
-        "peanut",
-        "nut",
-        "chocolate",
-        "cake",
-        "dulce de leche",
-        "caramel",
-        "creamy"
-      ],
-      "pairs": [
-        {
-          "id": "strawberry",
-          "why": "Peanut and berry - a PB&J cup with a brownie."
-        },
-        {
-          "id": "chocolate-fondant",
-          "why": "Dark chocolate doubles the brownie and reins in the sugar."
-        },
-        {
-          "id": "boysenberry",
-          "why": "Tangy berry yoghurt for a creamier PB&J."
-        },
-        {
-          "id": "coffee",
-          "why": "Roast meets roasted peanut and cuts through the caramel."
-        }
-      ]
-    },
-    {
-      "id": "sassy-lassi",
-      "sourceSlug": "sassy-lassi",
-      "name": "Sassy Lassi",
-      "kind": "special",
-      "format": "yoghurt gelato",
-      "family": "bright",
-      "description": "Mango sorbet and yoghurt gelato.",
-      "sensory": "Juicy mango and tangy yoghurt, like a mango lassi - light and fruity, a natural lift beside the richer specials.",
-      "colour": "#e86d68",
-      "profile": {
-        "richness": 2,
         "brightness": 3,
         "sweetness": 4,
         "roast": 0
       },
       "tags": [
-        "mango",
-        "yoghurt",
+        "caramel",
+        "vanilla",
+        "cheesecake",
+        "cream",
+        "fruit",
+        "salt",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "balls-deep",
+      "sourceSlug": "balls-deep",
+      "name": "Balls Deep",
+      "kind": "special",
+      "format": "gelato",
+      "family": "chocolate",
+      "description": "Gelato with chocolate gelato, chocolate mud cake and salted chocolate fudge.",
+      "sensory": "A current gelato profiled around fudge, caramel and cake.",
+      "colour": "#8b5a49",
+      "profile": {
+        "richness": 5,
+        "brightness": 0,
+        "sweetness": 5,
+        "roast": 3
+      },
+      "tags": [
+        "chocolate",
+        "fudge",
+        "caramel",
+        "biscuit",
+        "cake",
+        "salt",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "birthday-cake",
+      "sourceSlug": "birthday-cake",
+      "name": "Birthday Cake",
+      "kind": "special",
+      "format": "gelato",
+      "family": "bakery",
+      "description": "Gelato with milk gelato, milkbar birthday cake and birthday sprinkle clusters.",
+      "sensory": "A current gelato profiled around cream and cake.",
+      "colour": "#c68e6c",
+      "profile": {
+        "richness": 3,
+        "brightness": 0,
+        "sweetness": 3,
+        "roast": 0
+      },
+      "tags": [
+        "cream",
+        "biscuit",
+        "cake",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "christmas-pudding",
+      "sourceSlug": "christmas-pudding",
+      "name": "Christmas Pudding",
+      "kind": "special",
+      "format": "gelato",
+      "family": "custard",
+      "description": "Gelato with christmas pudding gelato.",
+      "sensory": "A current gelato profiled around creamy.",
+      "colour": "#dda869",
+      "profile": {
+        "richness": 3,
+        "brightness": 0,
+        "sweetness": 3,
+        "roast": 0
+      },
+      "tags": [
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "gingerbread-boy-band",
+      "sourceSlug": "gingerbread-boy-band",
+      "name": "Gingerbread Boy Band",
+      "kind": "special",
+      "format": "gelato",
+      "family": "chocolate",
+      "description": "Gelato with fior di latte gelato, gingerbread fudge and gingerbread cookies.",
+      "sensory": "A current gelato profiled around fudge, cookie and boozy.",
+      "colour": "#8b5a49",
+      "profile": {
+        "richness": 4,
+        "brightness": 0,
+        "sweetness": 4,
+        "roast": 3
+      },
+      "tags": [
+        "chocolate",
+        "fudge",
+        "biscuit",
+        "cookie",
+        "boozy",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "legally-blondie",
+      "sourceSlug": "legally-blondie",
+      "name": "Legally Blondie",
+      "kind": "special",
+      "format": "gelato",
+      "family": "chocolate",
+      "description": "Gelato with milk chocolate gelato, caramelised white chocolate chip, white chocolate pretzel blondie, pretzel topping and crushed pretzel.",
+      "sensory": "A current gelato profiled around milk chocolate, white chocolate and caramel.",
+      "colour": "#8b5a49",
+      "profile": {
+        "richness": 5,
+        "brightness": 0,
+        "sweetness": 5,
+        "roast": 3
+      },
+      "tags": [
+        "milk chocolate",
+        "white chocolate",
+        "chocolate",
+        "caramel",
+        "crunch",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "pandoro",
+      "sourceSlug": "pandoro",
+      "name": "Pandoro",
+      "kind": "special",
+      "format": "gelato",
+      "family": "custard",
+      "description": "Gelato with brioche gelato.",
+      "sensory": "A current gelato profiled around cream.",
+      "colour": "#dda869",
+      "profile": {
+        "richness": 3,
+        "brightness": 0,
+        "sweetness": 3,
+        "roast": 0
+      },
+      "tags": [
+        "cream",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "pavlova",
+      "sourceSlug": "pavlova",
+      "name": "Pavlova",
+      "kind": "special",
+      "format": "gelato",
+      "family": "tropical",
+      "description": "Gelato with vanilla gelato, raspberry puree, passionfruit puree and baked meringue.",
+      "sensory": "A current gelato profiled around vanilla, cream and passionfruit.",
+      "colour": "#efb04f",
+      "profile": {
+        "richness": 3,
+        "brightness": 5,
+        "sweetness": 3,
+        "roast": 0
+      },
+      "tags": [
+        "vanilla",
+        "cream",
+        "passionfruit",
+        "berry",
         "fruit",
         "tropical",
-        "creamy",
-        "fresh"
+        "creamy"
       ],
-      "pairs": [
-        {
-          "id": "passionfruit",
-          "why": "Passionfruit sharpens the mango into a full tropical cup."
-        },
-        {
-          "id": "chai-lo",
-          "why": "Mango lassi and chai - an Indian cafe pairing."
-        },
-        {
-          "id": "coconut-lychee",
-          "why": "Coconut softens the yoghurt tang; lychee adds a floral note."
-        },
-        {
-          "id": "macadamia-crunch",
-          "why": "Buttery macadamia and white chocolate anchor the fruit."
-        }
-      ]
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "super-flan",
+      "sourceSlug": "super-flan",
+      "name": "Super Flan",
+      "kind": "special",
+      "format": "gelato",
+      "family": "custard",
+      "description": "Gelato with vanilla custard gelato and dulce de leche.",
+      "sensory": "A current gelato profiled around caramel, dulce de leche and vanilla.",
+      "colour": "#dda869",
+      "profile": {
+        "richness": 5,
+        "brightness": 0,
+        "sweetness": 5,
+        "roast": 0
+      },
+      "tags": [
+        "caramel",
+        "dulce de leche",
+        "vanilla",
+        "custard",
+        "cream",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
+    },
+    {
+      "id": "tim-tam-slam",
+      "sourceSlug": "tim-tam-slam",
+      "name": "Tim Tam Slam",
+      "kind": "special",
+      "format": "gelato",
+      "family": "chocolate",
+      "description": "Gelato with coffee gelato, milk chocolate gelato, tim tam biscuits and dark chocolate fudge.",
+      "sensory": "A current gelato profiled around dark chocolate, milk chocolate and fudge.",
+      "colour": "#8b5a49",
+      "profile": {
+        "richness": 5,
+        "brightness": 0,
+        "sweetness": 3,
+        "roast": 5
+      },
+      "tags": [
+        "dark chocolate",
+        "milk chocolate",
+        "chocolate",
+        "fudge",
+        "coffee",
+        "roast",
+        "cream",
+        "biscuit",
+        "creamy"
+      ],
+      "pairs": [],
+      "needsReview": true
     }
   ]
 }

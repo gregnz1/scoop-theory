@@ -1,0 +1,165 @@
+{
+  "rotation": {
+    "label": "December 2026 specials",
+    "from": "2026-12-01",
+    "to": "2027-01-05"
+  },
+  "changed": true,
+  "added": [
+    {
+      "slug": "apple-pie-v2-0",
+      "name": "Apple Pie V2.0",
+      "bases": [
+        "Spiced Vanilla Gelato"
+      ],
+      "additions": [
+        "Salted Caramel",
+        "Apple Cream Cheese Pie"
+      ],
+      "themes": [
+        "fruity",
+        "caramel",
+        "creamy"
+      ]
+    },
+    {
+      "slug": "balls-deep",
+      "name": "Balls Deep",
+      "bases": [
+        "Chocolate Gelato"
+      ],
+      "additions": [
+        "Chocolate Mud Cake",
+        "Salted Chocolate Fudge"
+      ],
+      "themes": [
+        "chocolate",
+        "caramel"
+      ]
+    },
+    {
+      "slug": "birthday-cake",
+      "name": "Birthday Cake",
+      "bases": [
+        "Milk Gelato"
+      ],
+      "additions": [
+        "Milkbar Birthday Cake",
+        "Birthday Sprinkle Clusters"
+      ],
+      "themes": [
+        "creamy"
+      ]
+    },
+    {
+      "slug": "christmas-pudding",
+      "name": "Christmas Pudding",
+      "bases": [
+        "Christmas Pudding Gelato"
+      ],
+      "additions": [],
+      "themes": [
+        "boozy"
+      ]
+    },
+    {
+      "slug": "gingerbread-boy-band",
+      "name": "Gingerbread Boy Band",
+      "bases": [
+        "Fior Di Latte Gelato"
+      ],
+      "additions": [
+        "Gingerbread Fudge",
+        "Gingerbread Cookies"
+      ],
+      "themes": [
+        "chocolate"
+      ]
+    },
+    {
+      "slug": "legally-blondie",
+      "name": "Legally Blondie",
+      "bases": [
+        "Milk Chocolate Gelato"
+      ],
+      "additions": [
+        "Caramelised White Chocolate Chip",
+        "White Chocolate Pretzel Blondie",
+        "Pretzel Topping",
+        "Crushed Pretzel"
+      ],
+      "themes": []
+    },
+    {
+      "slug": "pandoro",
+      "name": "Pandoro",
+      "bases": [
+        "Brioche Gelato"
+      ],
+      "additions": [],
+      "themes": [
+        "creamy"
+      ]
+    },
+    {
+      "slug": "pavlova",
+      "name": "Pavlova",
+      "bases": [
+        "Vanilla Gelato"
+      ],
+      "additions": [
+        "Raspberry Puree",
+        "Passionfruit Puree",
+        "Baked Meringue"
+      ],
+      "themes": [
+        "fruity",
+        "creamy"
+      ]
+    },
+    {
+      "slug": "super-flan",
+      "name": "Super Flan",
+      "bases": [
+        "Vanilla Custard Gelato"
+      ],
+      "additions": [
+        "Dulce De Leche"
+      ],
+      "themes": [
+        "caramel",
+        "creamy"
+      ]
+    },
+    {
+      "slug": "tim-tam-slam",
+      "name": "Tim Tam Slam",
+      "bases": [
+        "Coffee Gelato",
+        "Milk Chocolate Gelato"
+      ],
+      "additions": [
+        "Tim Tam Biscuits",
+        "Dark Chocolate Fudge"
+      ],
+      "themes": [
+        "chocolate",
+        "coffee",
+        "creamy"
+      ]
+    }
+  ],
+  "removed": [
+    "Bishciaffed",
+    "Chai-Lo",
+    "Cheese Louise",
+    "Coconut Pandan Tiramisu",
+    "Cowabunga",
+    "Gorgeous Dave",
+    "Mississippi Mud Pie",
+    "Mr Messina",
+    "Number Two",
+    "Sassy Lassi"
+  ],
+  "kept": []
+}
