@@ -16,27 +16,42 @@
       "name": "Apple Pie V2.0",
       "kind": "special",
       "format": "gelato",
-      "family": "custard",
-      "description": "Gelato with spiced vanilla gelato, salted caramel and apple cream cheese pie.",
-      "sensory": "A current gelato profiled around caramel, vanilla and cheesecake.",
-      "colour": "#dda869",
+      "family": "bakery",
+      "description": "Spiced vanilla gelato with salted caramel and apple cream cheese pie.",
+      "sensory": "Warm spice and baked apple with salty caramel and a cheesecake tang - rich and dessert-sweet, so it wants a sharp sorbet or bitter roast beside it.",
+      "colour": "#c68e6c",
       "profile": {
-        "richness": 5,
-        "brightness": 3,
+        "richness": 4,
+        "brightness": 1,
         "sweetness": 4,
-        "roast": 0
+        "roast": 1
       },
       "tags": [
+        "fruit",
         "caramel",
         "vanilla",
         "cheesecake",
-        "cream",
-        "fruit",
         "salt",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "vanilla",
+          "why": "Pie and a plain scoop - apple pie a la mode."
+        },
+        {
+          "id": "lemon",
+          "why": "Sharp lemon lifts the baked apple and cuts the caramel."
+        },
+        {
+          "id": "coffee",
+          "why": "Spiced apple pie and an espresso - the cafe-counter order."
+        },
+        {
+          "id": "super-flan",
+          "why": "Caramel bridge - salted caramel meets dulce de leche custard."
+        }
+      ]
     },
     {
       "id": "balls-deep",
@@ -45,26 +60,41 @@
       "kind": "special",
       "format": "gelato",
       "family": "chocolate",
-      "description": "Gelato with chocolate gelato, chocolate mud cake and salted chocolate fudge.",
-      "sensory": "A current gelato profiled around fudge, caramel and cake.",
+      "description": "Chocolate gelato with chocolate mud cake and salted chocolate fudge.",
+      "sensory": "Chocolate three ways - dense mud cake and salty fudge in a cocoa base. Very rich, so it needs sharp fruit or bitter coffee to cut it.",
       "colour": "#8b5a49",
       "profile": {
         "richness": 5,
         "brightness": 0,
-        "sweetness": 5,
-        "roast": 3
+        "sweetness": 4,
+        "roast": 4
       },
       "tags": [
         "chocolate",
+        "cocoa",
         "fudge",
-        "caramel",
-        "biscuit",
         "cake",
         "salt",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "blood-orange",
+          "why": "Bitter orange and chocolate - a jaffa that cuts through the fudge."
+        },
+        {
+          "id": "strawberry",
+          "why": "Bright berry sorbet resets the palate between chocolate mouthfuls."
+        },
+        {
+          "id": "coffee",
+          "why": "Espresso deepens the cocoa - mocha mud cake."
+        },
+        {
+          "id": "hazelnut",
+          "why": "Roast hazelnut and chocolate fudge - a gianduja bridge."
+        }
+      ]
     },
     {
       "id": "birthday-cake",
@@ -73,23 +103,40 @@
       "kind": "special",
       "format": "gelato",
       "family": "bakery",
-      "description": "Gelato with milk gelato, milkbar birthday cake and birthday sprinkle clusters.",
-      "sensory": "A current gelato profiled around cream and cake.",
+      "description": "Milk gelato with Milkbar birthday cake and birthday sprinkle clusters.",
+      "sensory": "Buttery vanilla cake and crunchy sprinkles in sweet milk - very sweet and mild, so it needs a sharp berry or citrus lift.",
       "colour": "#c68e6c",
       "profile": {
-        "richness": 3,
+        "richness": 4,
         "brightness": 0,
-        "sweetness": 3,
-        "roast": 0
+        "sweetness": 5,
+        "roast": 1
       },
       "tags": [
-        "cream",
-        "biscuit",
         "cake",
+        "milk",
+        "vanilla",
+        "crunch",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "strawberry",
+          "why": "Berry sorbet is the jam layer the cake is missing."
+        },
+        {
+          "id": "chocolate-fondant",
+          "why": "Dark chocolate icing on a vanilla cake - the party slice."
+        },
+        {
+          "id": "lemon",
+          "why": "Sharp lemon cuts the sugar, like a lemon-iced sponge."
+        },
+        {
+          "id": "pavlova",
+          "why": "Two party desserts - cake beside berry-and-passionfruit pav."
+        }
+      ]
     },
     {
       "id": "christmas-pudding",
@@ -98,20 +145,40 @@
       "kind": "special",
       "format": "gelato",
       "family": "custard",
-      "description": "Gelato with christmas pudding gelato.",
-      "sensory": "A current gelato profiled around creamy.",
+      "description": "Christmas pudding gelato.",
+      "sensory": "Dark dried fruit and warm spice with a boozy edge - rich and wintry, so it likes bitter orange or a plain creamy partner.",
       "colour": "#dda869",
       "profile": {
-        "richness": 3,
-        "brightness": 0,
-        "sweetness": 3,
-        "roast": 0
+        "richness": 4,
+        "brightness": 1,
+        "sweetness": 4,
+        "roast": 2
       },
       "tags": [
+        "dried fruit",
+        "raisin",
+        "boozy",
+        "cake",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "vanilla",
+          "why": "Pudding with custard - the way it's served on the day."
+        },
+        {
+          "id": "blood-orange",
+          "why": "Candied-peel orange brightens the dried fruit and spice."
+        },
+        {
+          "id": "rum-raisin",
+          "why": "Boozy dried fruit twice over - pudding and its rum-soaked cousin."
+        },
+        {
+          "id": "coffee",
+          "why": "Espresso after Christmas pudding - the end-of-lunch order."
+        }
+      ]
     },
     {
       "id": "gingerbread-boy-band",
@@ -119,26 +186,41 @@
       "name": "Gingerbread Boy Band",
       "kind": "special",
       "format": "gelato",
-      "family": "chocolate",
-      "description": "Gelato with fior di latte gelato, gingerbread fudge and gingerbread cookies.",
-      "sensory": "A current gelato profiled around fudge, cookie and boozy.",
-      "colour": "#8b5a49",
+      "family": "bakery",
+      "description": "Fior di latte gelato with gingerbread fudge and gingerbread cookies.",
+      "sensory": "Clean milk base with warm ginger spice, chewy fudge and crisp cookie - sweet and spiced, so it likes citrus or a bitter roast beside it.",
+      "colour": "#c68e6c",
       "profile": {
         "richness": 4,
         "brightness": 0,
         "sweetness": 4,
-        "roast": 3
+        "roast": 2
       },
       "tags": [
-        "chocolate",
-        "fudge",
-        "biscuit",
         "cookie",
-        "boozy",
+        "biscuit",
+        "fudge",
+        "milk",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "blood-orange",
+          "why": "Orange and ginger - the Christmas spice pairing."
+        },
+        {
+          "id": "coffee",
+          "why": "Gingerbread and espresso - a gingerbread latte in a cup."
+        },
+        {
+          "id": "apple-pie-v2-0",
+          "why": "Spice bridge - gingerbread beside spiced apple pie."
+        },
+        {
+          "id": "lemon",
+          "why": "Lemon and ginger - sharp citrus brightens the spice."
+        }
+      ]
     },
     {
       "id": "legally-blondie",
@@ -146,26 +228,44 @@
       "name": "Legally Blondie",
       "kind": "special",
       "format": "gelato",
-      "family": "chocolate",
-      "description": "Gelato with milk chocolate gelato, caramelised white chocolate chip, white chocolate pretzel blondie, pretzel topping and crushed pretzel.",
-      "sensory": "A current gelato profiled around milk chocolate, white chocolate and caramel.",
-      "colour": "#8b5a49",
+      "family": "bakery",
+      "description": "Milk chocolate gelato with caramelised white chocolate chips, white chocolate pretzel blondie and crushed pretzel.",
+      "sensory": "Milk chocolate and toasty white chocolate with chewy blondie and salty pretzel crunch - very rich and sweet, so it needs a sharp fruit lift.",
+      "colour": "#c68e6c",
       "profile": {
         "richness": 5,
         "brightness": 0,
         "sweetness": 5,
-        "roast": 3
+        "roast": 2
       },
       "tags": [
         "milk chocolate",
-        "white chocolate",
         "chocolate",
+        "white chocolate",
         "caramel",
+        "cake",
+        "salt",
         "crunch",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "strawberry",
+          "why": "Berry sorbet cuts the sweetness - chocolate-dipped strawberries."
+        },
+        {
+          "id": "passionfruit",
+          "why": "Tangy passionfruit slices through the caramelised white chocolate."
+        },
+        {
+          "id": "coffee",
+          "why": "Bitter espresso against salty-sweet pretzel and blondie."
+        },
+        {
+          "id": "salted-caramel",
+          "why": "Salty caramel and white chocolate on both sides - a sweet bridge."
+        }
+      ]
     },
     {
       "id": "pandoro",
@@ -173,22 +273,40 @@
       "name": "Pandoro",
       "kind": "special",
       "format": "gelato",
-      "family": "custard",
-      "description": "Gelato with brioche gelato.",
-      "sensory": "A current gelato profiled around cream.",
-      "colour": "#dda869",
+      "family": "bakery",
+      "description": "Brioche gelato.",
+      "sensory": "Buttery, lightly sweet brioche - soft and mild, a gentle base that takes fruit, chocolate or coffee alike.",
+      "colour": "#c68e6c",
       "profile": {
         "richness": 3,
         "brightness": 0,
         "sweetness": 3,
-        "roast": 0
+        "roast": 1
       },
       "tags": [
-        "cream",
+        "cake",
+        "milk",
+        "vanilla",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "strawberry",
+          "why": "Pandoro with berries - the Italian Christmas way to serve it."
+        },
+        {
+          "id": "chocolate-fondant",
+          "why": "Dark chocolate over sweet bread - a chocolate brioche."
+        },
+        {
+          "id": "blood-orange",
+          "why": "Orange and brioche, like candied peel in panettone."
+        },
+        {
+          "id": "christmas-pudding",
+          "why": "Two Christmas cakes - Italian and British on one cone."
+        }
+      ]
     },
     {
       "id": "pavlova",
@@ -196,27 +314,42 @@
       "name": "Pavlova",
       "kind": "special",
       "format": "gelato",
-      "family": "tropical",
-      "description": "Gelato with vanilla gelato, raspberry puree, passionfruit puree and baked meringue.",
-      "sensory": "A current gelato profiled around vanilla, cream and passionfruit.",
-      "colour": "#efb04f",
+      "family": "bright",
+      "description": "Vanilla gelato with raspberry puree, passionfruit puree and baked meringue.",
+      "sensory": "Tart raspberry and passionfruit through sweet vanilla with crisp meringue - bright and sugary, so it suits a richer chocolate or cream partner.",
+      "colour": "#e86d68",
       "profile": {
         "richness": 3,
-        "brightness": 5,
-        "sweetness": 3,
+        "brightness": 3,
+        "sweetness": 4,
         "roast": 0
       },
       "tags": [
-        "vanilla",
-        "cream",
-        "passionfruit",
         "berry",
+        "passionfruit",
         "fruit",
-        "tropical",
+        "vanilla",
+        "acidic",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "passionfruit",
+          "why": "More passionfruit - the pav's topping turned up."
+        },
+        {
+          "id": "chocolate-fondant",
+          "why": "Dark chocolate grounds the fruit and meringue."
+        },
+        {
+          "id": "coconut-lychee",
+          "why": "Coconut cream and lychee with passionfruit - a tropical pav."
+        },
+        {
+          "id": "white-choc-hazelnut",
+          "why": "White chocolate and berries, with a nutty base under the fruit."
+        }
+      ]
     },
     {
       "id": "super-flan",
@@ -225,25 +358,40 @@
       "kind": "special",
       "format": "gelato",
       "family": "custard",
-      "description": "Gelato with vanilla custard gelato and dulce de leche.",
-      "sensory": "A current gelato profiled around caramel, dulce de leche and vanilla.",
+      "description": "Vanilla custard gelato with dulce de leche.",
+      "sensory": "Eggy vanilla custard swirled with thick dulce de leche, like a creme caramel - very rich and sweet, so it needs bitter coffee or a sharp sorbet.",
       "colour": "#dda869",
       "profile": {
         "richness": 5,
         "brightness": 0,
         "sweetness": 5,
-        "roast": 0
+        "roast": 1
       },
       "tags": [
-        "caramel",
-        "dulce de leche",
-        "vanilla",
         "custard",
-        "cream",
+        "vanilla",
+        "dulce de leche",
+        "caramel",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "coffee",
+          "why": "Espresso over caramel custard - flan with a cortado."
+        },
+        {
+          "id": "blood-orange",
+          "why": "Bitter orange peel cuts the custard's sweetness."
+        },
+        {
+          "id": "super-dulce",
+          "why": "Dulce de leche on both sides - flan and its big sibling."
+        },
+        {
+          "id": "passionfruit",
+          "why": "Sharp passionfruit lifts the custard, like a tropical flan."
+        }
+      ]
     },
     {
       "id": "tim-tam-slam",
@@ -252,28 +400,42 @@
       "kind": "special",
       "format": "gelato",
       "family": "chocolate",
-      "description": "Gelato with coffee gelato, milk chocolate gelato, tim tam biscuits and dark chocolate fudge.",
-      "sensory": "A current gelato profiled around dark chocolate, milk chocolate and fudge.",
+      "description": "Coffee gelato and milk chocolate gelato with Tim Tam biscuits and dark chocolate fudge.",
+      "sensory": "Mocha with chocolate biscuit and dark fudge, like a Tim Tam dunked in coffee - rich and roasty, so it wants a bright fruit sorbet to lift it.",
       "colour": "#8b5a49",
       "profile": {
         "richness": 5,
         "brightness": 0,
-        "sweetness": 3,
-        "roast": 5
+        "sweetness": 4,
+        "roast": 4
       },
       "tags": [
-        "dark chocolate",
+        "coffee",
         "milk chocolate",
+        "dark chocolate",
         "chocolate",
         "fudge",
-        "coffee",
-        "roast",
-        "cream",
         "biscuit",
         "creamy"
       ],
-      "pairs": [],
-      "needsReview": true
+      "pairs": [
+        {
+          "id": "blood-orange",
+          "why": "Bitter orange and mocha - a jaffa with your coffee."
+        },
+        {
+          "id": "strawberry",
+          "why": "Bright berry sorbet lifts the mocha and fudge."
+        },
+        {
+          "id": "hazelnut",
+          "why": "Roast hazelnut and mocha - a coffee-house bridge."
+        },
+        {
+          "id": "cookies-cream",
+          "why": "Chocolate biscuit on both sides - Tim Tam meets cookies."
+        }
+      ]
     }
   ]
 }
